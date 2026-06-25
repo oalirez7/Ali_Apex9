@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali_Apex9 - آموزش کالاف دیوتی و بازی‌های دیگر</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap');
+        
+        :root {
+            --primary: #00ff9d;
+            --dark: #0a0a0a;
+            --card: #1a1a1a;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: var(--dark);
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #111, #1a1a1a);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 3px solid var(--primary);
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 2.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-shadow: 0 0 15px var(--primary);
+        }
+        
+        .menu a {
+            color: #ddd;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .menu a:hover {
+            color: var(--primary);
+        }
+        
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), 
+                        url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=1600') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 4rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            text-shadow: 0 0 30px var(--primary);
+        }
+        
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+        }
+        
+        .btn {
+            background: var(--primary);
+            color: #000;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 25px var(--primary);
+        }
+        
+        section {
+            max-width: 1200px;
+            margin: 80px auto;
+            padding: 0 20px;
+        }
+        
+        h2 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            text-align: center;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 15px;
+            display: inline-block;
+        }
+        
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 25px;
+        }
+        
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            overflow: hidden;
+            transition: all 0.4s;
+            border: 1px solid #333;
+        }
+        
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 255, 157, 0.2);
+        }
+        
+        .card iframe {
+            width: 100%;
+            height: 210px;
+            border: none;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        #about {
+            background: #111;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        footer {
+            background: #050505;
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 2px solid var(--primary);
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.8rem; }
+            .hero p { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Ali_Apex9</div>
+            <div class="menu">
+                <a href="#home">خانه</a>
+                <a href="#videos">آموزش‌ها</a>
+                <a href="#about">درباره من</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Ali_Apex9</h1>
+            <p>آموزش حرفه‌ای کالاف دیوتی وارزون و بازی‌های دیگر</p>
+            <button class="btn" onclick="document.getElementById('videos').scrollIntoView({behavior: 'smooth'})">
+                ببین آموزش‌ها رو
+            </button>
+        </div>
+    </section>
+
+    <section id="videos">
+        <h2>آخرین آموزش‌ها</h2>
+        <div class="video-grid">
+            <div class="card">
+                <iframe src="https://www.aparat.com/video/embed/qoboj7g" allowfullscreen></iframe>
+                <div class="card-content">
+                    <h3>بهترین لوداوت کالاف دیوتی وارزون ۲۰۲۶</h3>
+                    <p>راهنمای کامل تنظیمات و لوداوت قوی</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <iframe src="https://www.aparat.com/video/embed/VIDEO_ID_HERE" allowfullscreen></iframe>
+                <div class="card-content">
+                    <h3>ترفندهای مخفی و تکنیک‌های پرو</h3>
+                    <p>حرکات پیشرفته که سطح بازیت رو عوض می‌کنه</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <iframe src="https://www.aparat.com/video/embed/VIDEO_ID_HERE" allowfullscreen></iframe>
+                <div class="card-content">
+                    <h3>بهترین تنظیمات حساسیت</h3>
+                    <p>تنظیمات دقیق برای دقت بالاتر</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>درباره من</h2>
+        <p style="max-width:700px; margin:0 auto; font-size:1.2rem;">
+            سلام! من علی هستم، با نام کاربری <strong>Ali_Apex9</strong>.<br>
+            عاشق بازی کالاف دیوتی و گیمینگ هستم. اینجا بهترین آموزش‌های فارسی رو برای گیمرهای ایرانی آماده می‌کنم.
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; ۱۴۰۵ - Ali_Apex9 - تمام حقوق محفوظ است</p>
+    </footer>
+
+</body>
+</html>
